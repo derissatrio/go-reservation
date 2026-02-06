@@ -1,0 +1,23 @@
+[RESV0400]
+message = "Bad request"
+description = "The provided data is invalid or incomplete"
+
+[RESV0401]
+message = "Unauthorized"
+description = "Authentication is required to access this resource"
+
+[RESV0403]
+message = "Forbidden"
+description = "You don't have permission to perform this action"
+
+[RESV0404]
+message = "Not found"
+description = "The requested resource was not found"
+
+[RESV0409]
+message = "Conflict"
+description = "The request conflicts with existing data"
+
+[RESV0500]
+message = "Internal server error"
+description = "An unexpected error occurred. Please try again later"

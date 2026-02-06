@@ -1,0 +1,23 @@
+[RESV0400]
+message = "Permintaan tidak valid"
+description = "Data yang diberikan tidak valid atau tidak lengkap"
+
+[RESV0401]
+message = "Tidak terautentikasi"
+description = "Otentikasi diperlukan untuk mengakses resource ini"
+
+[RESV0403]
+message = "Terlarang"
+description = "Anda tidak memiliki izin untuk melakukan aksi ini"
+
+[RESV0404]
+message = "Tidak ditemukan"
+description = "Resource yang diminta tidak ditemukan"
+
+[RESV0409]
+message = "Konflik"
+description = "Permintaan bertentangan dengan data yang sudah ada"
+
+[RESV0500]
+message = "Kesalahan server internal"
+description = "Terjadi kesalahan tak terduga. Silakan coba lagi nanti"

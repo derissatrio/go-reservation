@@ -1,0 +1,16 @@
+all: true
+filename: "{{.InterfaceName | snakecase }}_mock.go"
+force-file-write: true
+formatter: goimports
+log-level: info
+structname: "{{.InterfaceName}}Mock"
+pkgname: mocks
+require-template-schema-exists: true
+template: testify
+packages:
+  reservation/domain/service:
+    config:
+      dir: "domain/service/mocks"
+  reservation/domain/repository:
+    config:
+      dir: "domain/repository/mocks"
